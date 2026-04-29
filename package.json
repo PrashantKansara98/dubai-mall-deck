@@ -35,5 +35,18 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@gsap/react": "^2.1.2",
+    "@headlessui/react": "^2.2.10",
+    "autoprefixer": "^10.5.0",
+    "clsx": "^2.1.1",
+    "gsap": "^3.15.0",
+    "postcss": "^8.5.10",
+    "react-countup": "^6.5.3",
+    "react-intersection-observer": "^10.0.3",
+    "react-player": "^3.4.0",
+    "react-router-dom": "^7.14.2",
+    "tailwindcss": "^3.4.19"
   }
 }
